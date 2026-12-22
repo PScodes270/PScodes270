@@ -7,6 +7,7 @@
 I build practical software systems at the intersection of **AI, retrieval, and backend infrastructure**.
 
 [![GitHub](https://img.shields.io/badge/GitHub-PScodes270-181717?style=for-the-badge&logo=github)](https://github.com/PScodes270)
+[![Email](https://img.shields.io/badge/Email-Contact%20me-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:parvs7834@gmail.com)
 
 </div>
 
@@ -44,7 +45,7 @@ I'm interested in building systems that solve concrete problems, not just demos.
 
 **Tools & Technologies**
 
-<img src="https://skillicons.dev/icons?i=fastapi,mongodb,postgres,mysql,git,github,linux,vscode" alt="FastAPI, MongoDB, PostgreSQL, MySQL, Git, GitHub, Linux and VS Code" />
+<img src="https://skillicons.dev/icons?i=nodejs,mongodb,postgres,mysql,git,github,linux,vscode" alt="Node.js, MongoDB, PostgreSQL, MySQL, Git, GitHub, Linux and VS Code" />
 
 </div>
 
