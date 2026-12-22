@@ -7,6 +7,7 @@
 I build practical software systems at the intersection of **AI, retrieval, and backend infrastructure**.
 
 [![GitHub](https://img.shields.io/badge/GitHub-PScodes270-181717?style=for-the-badge&logo=github)](https://github.com/PScodes270)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/parv-saini-67155831b/)
 [![Email](https://img.shields.io/badge/Email-Contact%20me-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:parvs7834@gmail.com)
 
 </div>
@@ -41,7 +42,7 @@ I'm interested in building systems that solve concrete problems, not just demos.
 
 **Languages**
 
-<img src="https://skillicons.dev/icons?i=python,cpp,java,js,ts,html,css" alt="Python, C++, Java, JavaScript, TypeScript, HTML and CSS" />
+<img src="https://skillicons.dev/icons?i=python,c,cpp,java,js,ts,html,css" alt="Python, C++, Java, JavaScript, TypeScript, HTML and CSS" />
 
 **Tools & Technologies**
 
