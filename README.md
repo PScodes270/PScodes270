@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hey, I'm Parv Saini 👋
+# Hi, I'm Parv Saini 👋
 
 ### AI Engineering · Backend Systems · Machine Learning
 
